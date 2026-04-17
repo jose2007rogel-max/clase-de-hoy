@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>funcionmate</title>
+</head>
+
+<body>
+    <h1>matematicas</h1>
+    <div>
+        <form onsubmit="funcionesMatematicas(event)">
+            <div>
+                <label for="numero">ingrese el numero</label>
+                <input type="text" id="numero" name="numero">
+            </div>
+            <div>
+                <button type="submit">enviar</button>
+            </div>
+        </form>
+    </div>
+    <h2>resultados</h2>
+    <div>
+        <p id="resultado"></p>
+    </div>
+    <script src="js/funciones.js"></script>
+</body>
+
+</html>
